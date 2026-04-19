@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Signup</title>
+
+<style>
+body {
+    background-color: #f26c2a;
+    font-family: Arial;
+}
+
+.header {
+    background-color: #e0a040;
+    padding: 20px;
+    border: 4px dotted black;
+    color: yellow;
+}
+
+.form-box {
+    background-color: #e0a040;
+    border: 4px dashed black;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+span {
+    color: red;
+    font-size: 12px;
+    display: block;
+}
+
+#successMsg {
+    color: green;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    <h1>"A Future Illuminated by Our Knowledge"</h1>
+</div>
+
+<div class="form-box">
+
+<form onsubmit="return validateForm()">
+
+<p>Full Name:</p>
+<input type="text" id="fullname">
+<span id="nameError"></span>
+
+<p>Birthdate:</p>
+<input type="date" id="birthdate">
+<span id="birthError"></span>
+
+<p>Sex:</p>
+<input type="radio" name="sex"> Male
+<input type="radio" name="sex"> Female
+<span id="sexError"></span>
+
+<p>Email:</p>
+<input type="text" id="email">
+<span id="emailError"></span>
+
+<p>Username:</p>
+<input type="text" id="username">
+<span id="userError"></span>
+
+<p>Password:</p>
+<input type="password" id="password">
+<span id="passError"></span>
+
+<p>Confirm Password:</p>
+<input type="password" id="confirmPassword">
+<span id="confirmError"></span>
+
+<h3>Questions</h3>
+
+<p>Main cause of global warming:</p>
+<select id="cause">
+    <option value="">-- choose --</option>
+    <option value="pollution">Pollution</option>
+    <option value="trees">Cutting trees</option>
+</select>
+<span id="causeError"></span>
+
+<p>What actions do you support?</p>
+<input type="checkbox" name="action"> Recycling
+<input type="checkbox" name="action"> Saving energy
+<span id="actionError"></span>
+
+<p>How concerned are you?</p>
+<input type="radio" name="concern"> Very
+<input type="radio" name="concern"> Not much
+<span id="concernError"></span>
+
+<br><br>
+
+<button type="submit">Join and Help the Earth!</button>
+
+<p id="successMsg"></p>
+
+</form>
+
+<br>
+
+<!-- HOME BUTTON BELOW -->
+<a href="home.html">
+    <button>Home</button>
+</a>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
